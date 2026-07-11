@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop the Showroom — Budu Furnitures</title>
+<meta name="description" content="Browse the full Budu Furnitures showroom — sofas, tables, beds, storage and lighting, filterable by room, category, colour and price.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="utility-bar">Complimentary design consultation on orders over $2,000 — <strong>Book a Studio Visit</strong></div>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">Budu <small>Furnitures</small></a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="shop.html" class="is-active">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="shop.html" class="icon-btn" aria-label="Search the showroom">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.6" y2="16.6"/></svg>
+      </a>
+      <button class="icon-btn" data-open="compare" aria-label="Open compare">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="8" height="16" rx="2"/><rect x="13" y="4" width="8" height="16" rx="2"/></svg>
+        <span class="count js-compare-count" style="display:none;">0</span>
+      </button>
+      <button class="icon-btn" data-open="wishlist" aria-label="Open wishlist">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7.5-4.6-10-9.3C.4 8 2 4 6 4c2.2 0 3.7 1.2 6 3.6C14.3 5.2 15.8 4 18 4c4 0 5.6 4 4 7.7C19.5 16.4 12 21 12 21z"/></svg>
+        <span class="count js-wish-count" style="display:none;">0</span>
+      </button>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu">
+  <nav class="mobile-menu-links">
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="mobile-menu-foot">
+    <div class="mobile-menu-socials">
+      <a href="https://www.instagram.com/budufurnitures/?hl=en" target="_blank" rel="noopener">Instagram</a>
+      <a href="tel:+233200000000">Call Us</a>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+
+  <section class="page-banner">
+    <div class="page-banner-media"><div class="scene" style="--scene-bg: linear-gradient(160deg, #e6d9c8, #c9b8a4);"></div></div>
+    <div class="container">
+      <div class="breadcrumbs"><a href="index.html">Home</a><span>/</span><span>Shop</span></div>
+      <span class="eyebrow eyebrow--center">The Full Collection</span>
+      <h1 class="display-1">Shop the Showroom</h1>
+    </div>
+  </section>
+
+  <section class="section--tight">
+    <div class="container">
+      <div class="shop-layout">
+
+        <aside class="filters">
+          <div class="filter-group">
+            <h4>Room</h4>
+            <div class="filter-list">
+              <label><input type="checkbox" data-filter-room="living-room"> Living Room</label>
+              <label><input type="checkbox" data-filter-room="bedroom"> Bedroom</label>
+              <label><input type="checkbox" data-filter-room="dining-room"> Dining Room</label>
+              <label><input type="checkbox" data-filter-room="office"> Office</label>
+              <label><input type="checkbox" data-filter-room="outdoor"> Outdoor</label>
+              <label><input type="checkbox" data-filter-room="kids-room"> Kids Room</label>
+            </div>
+          </div>
+          <div class="filter-group">
+            <h4>Category</h4>
+            <div class="filter-list">
+              <label><input type="checkbox" data-filter-category="Sofas"> Sofas</label>
+              <label><input type="checkbox" data-filter-category="Chairs"> Chairs</label>
+              <label><input type="checkbox" data-filter-category="Tables"> Tables</label>
+              <label><input type="checkbox" data-filter-category="Beds"> Beds</label>
+              <label><input type="checkbox" data-filter-category="Storage"> Storage</label>
+              <label><input type="checkbox" data-filter-category="Lighting"> Lighting</label>
+              <label><input type="checkbox" data-filter-category="Outdoor"> Outdoor</label>
+              <label><input type="checkbox" data-filter-category="Kids"> Kids</label>
+            </div>
+          </div>
+          <div class="filter-group">
+            <h4>Finish</h4>
+            <div class="filter-swatches">
+              <button class="filter-swatch" style="background:#1c1a18;" data-filter-color="Black" aria-label="Black"></button>
+              <button class="filter-swatch" style="background:#f5f2ec;" data-filter-color="White" aria-label="White"></button>
+              <button class="filter-swatch" style="background:#5b4230;" data-filter-color="Walnut" aria-label="Walnut"></button>
+              <button class="filter-swatch" style="background:#c8a878;" data-filter-color="Oak" aria-label="Oak"></button>
+              <button class="filter-swatch" style="background:#5e2a23;" data-filter-color="Mahogany" aria-label="Mahogany"></button>
+              <button class="filter-swatch" style="background:#b4b2aa;" data-filter-color="Ash" aria-label="Ash"></button>
+              <button class="filter-swatch" style="background:#3c3c3e;" data-filter-color="Dark Grey" aria-label="Dark Grey"></button>
+              <button class="filter-swatch" style="background:#eee6d6;" data-filter-color="Cream" aria-label="Cream"></button>
+              <button class="filter-swatch" style="background:#c8aa82;" data-filter-color="Natural Wood" aria-label="Natural Wood"></button>
+            </div>
+          </div>
+          <div class="filter-group price-range">
+            <h4>Price</h4>
+            <input type="range" id="priceRange" min="300" max="4000" step="50" value="4000">
+            <div class="price-range-values"><span>Up to</span><span id="priceRangeValue">$4,000</span></div>
+          </div>
+          <button class="btn btn--outline btn--block" id="clearFilters">Clear All Filters</button>
+        </aside>
+
+        <div class="shop-main">
+          <div class="shop-toolbar">
+            <div class="shop-search">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.6" y2="16.6"/></svg>
+              <input type="text" id="shopSearchInput" placeholder="Search pieces, materials, collections…">
+            </div>
+            <div class="shop-toolbar-right">
+              <span class="results-count" id="resultsCount"></span>
+              <div class="sort-select">
+                <select id="sortSelect" aria-label="Sort products">
+                  <option value="featured">Featured</option>
+                  <option value="newest">Newest</option>
+                  <option value="price-low">Price: Low to High</option>
+                  <option value="price-high">Price: High to Low</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="active-filters" id="activeFilters"></div>
+
+          <div id="shopGrid" class="grid product-grid" data-reveal-group></div>
+
+          <div class="no-results" id="noResults">
+            <p class="lede" style="margin-inline:auto;">No pieces match those filters just yet. Try widening your search or clearing a filter.</p>
+          </div>
+
+          <div class="pagination" id="pagination"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Budu <small>Furnitures</small></a>
+        <p>Handcrafted furniture from Accra, Ghana — solid hardwoods, considered proportions, built to be lived with for generations.</p>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/budufurnitures/?hl=en" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="https://wa.me/233200000000" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.27-1.38a9.9 9.9 0 0 0 4.77 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.13-2.9-7C17.17 3.03 14.69 2 12.04 2z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="shop.html?room=living-room">Living Room</a></li>
+          <li><a href="shop.html?room=bedroom">Bedroom</a></li>
+          <li><a href="shop.html?room=dining-room">Dining Room</a></li>
+          <li><a href="shop.html">All Products</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="about.html#craftsmanship">Craftsmanship</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Care</h4>
+        <ul>
+          <li><a href="contact.html">Delivery Information</a></li>
+          <li><a href="contact.html">Returns &amp; Exchanges</a></li>
+          <li><a href="contact.html">Warranty</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="contact.html">Privacy Policy</a></li>
+          <li><a href="contact.html">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year>2026</span> Budu Furnitures. All rights reserved.</span>
+      <span>Handcrafted in Accra, Ghana</span>
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp-fab" href="https://wa.me/233200000000" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.27-1.38a9.9 9.9 0 0 0 4.77 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.13-2.9-7C17.17 3.03 14.69 2 12.04 2z"/></svg>
+</a>
+
+<div class="overlay-scrim"></div>
+
+<aside class="drawer" id="wishDrawer" aria-label="Wishlist">
+  <div class="drawer-head"><h3>Wishlist</h3><button data-close-drawer aria-label="Close wishlist">✕</button></div>
+  <div class="drawer-body" id="wishDrawerBody"></div>
+</aside>
+
+<aside class="drawer" id="compareDrawer" aria-label="Compare">
+  <div class="drawer-head"><h3>Compare</h3><button data-close-drawer aria-label="Close compare">✕</button></div>
+  <div class="drawer-body" id="compareDrawerBody"></div>
+</aside>
+
+<div class="modal-scrim" id="quickViewScrim">
+  <div class="quickview-modal"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

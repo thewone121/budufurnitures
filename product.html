@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product — Budu Furnitures</title>
+<meta name="description" content="View dimensions, finishes and materials for handcrafted Budu Furnitures pieces, and see how each one settles into a room.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="utility-bar">Complimentary design consultation on orders over $2,000 — <strong>Book a Studio Visit</strong></div>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">Budu <small>Furnitures</small></a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="shop.html" class="is-active">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="shop.html" class="icon-btn" aria-label="Search the showroom">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.6" y2="16.6"/></svg>
+      </a>
+      <button class="icon-btn" data-open="compare" aria-label="Open compare">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="8" height="16" rx="2"/><rect x="13" y="4" width="8" height="16" rx="2"/></svg>
+        <span class="count js-compare-count" style="display:none;">0</span>
+      </button>
+      <button class="icon-btn" data-open="wishlist" aria-label="Open wishlist">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7.5-4.6-10-9.3C.4 8 2 4 6 4c2.2 0 3.7 1.2 6 3.6C14.3 5.2 15.8 4 18 4c4 0 5.6 4 4 7.7C19.5 16.4 12 21 12 21z"/></svg>
+        <span class="count js-wish-count" style="display:none;">0</span>
+      </button>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu">
+  <nav class="mobile-menu-links">
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="mobile-menu-foot">
+    <div class="mobile-menu-socials">
+      <a href="https://www.instagram.com/budufurnitures/?hl=en" target="_blank" rel="noopener">Instagram</a>
+      <a href="tel:+233200000000">Call Us</a>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+  <section class="section--tight">
+    <div class="container">
+      <div class="breadcrumbs">
+        <a href="index.html">Home</a><span>/</span><a href="shop.html">Shop</a><span>/</span><span id="breadcrumbCurrent">Product</span>
+      </div>
+
+      <div class="product-detail" id="productDetail">
+        <div class="product-gallery">
+          <div class="gallery-main" id="galleryMain"></div>
+          <div class="gallery-thumbs" id="galleryThumbs"></div>
+        </div>
+
+        <div class="product-detail-info">
+          <span class="eyebrow" id="pdEyebrow">Collection</span>
+          <h1 id="pdTitle">Product Name</h1>
+          <div class="product-detail-price" id="pdPrice">$0</div>
+          <p class="product-detail-desc" id="pdDesc">Description.</p>
+
+          <div class="flex" style="align-items:center; gap: var(--space-3); margin-bottom: var(--space-6);">
+            <span style="color:var(--clay);">★★★★★</span>
+            <span class="field-hint" id="pdReviewCount">0 reviews</span>
+          </div>
+
+          <div class="option-group">
+            <div class="option-group-head"><h4>Finish</h4><span class="selected-value" id="pdColorLabel"></span></div>
+            <div class="color-options" id="pdColors"></div>
+          </div>
+
+          <div class="option-group">
+            <div class="option-group-head"><h4>Material</h4><span class="selected-value" id="pdMaterialLabel"></span></div>
+            <div class="material-options" id="pdMaterials"></div>
+          </div>
+
+          <table class="dimension-table">
+            <tbody id="pdDimensions"></tbody>
+          </table>
+
+          <div class="product-actions">
+            <button class="btn btn--solid" id="pdEnquire">Enquire About This Piece</button>
+            <button class="btn btn--outline btn--icon" id="pdWishlist" aria-label="Add to wishlist">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7.5-4.6-10-9.3C.4 8 2 4 6 4c2.2 0 3.7 1.2 6 3.6C14.3 5.2 15.8 4 18 4c4 0 5.6 4 4 7.7C19.5 16.4 12 21 12 21z"/></svg>
+            </button>
+            <button class="btn btn--outline btn--icon" id="pdCompare" aria-label="Add to compare">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="8" height="16" rx="2"/><rect x="13" y="4" width="8" height="16" rx="2"/></svg>
+            </button>
+          </div>
+
+          <ul class="product-meta-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="7" width="15" height="10" rx="1"/><path d="M16 10h3l4 4v3h-7"/><circle cx="5.5" cy="19" r="1.8"/><circle cx="17.5" cy="19" r="1.8"/></svg><span>Delivery in 2–4 weeks, nationwide across Ghana, complimentary assembly included.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4.5 8-11V5l-8-3-8 3v6c0 6.5 8 11 8 11z"/></svg><span>5-year structural warranty on every frame we build.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg><span>Made to order, by hand, in our Accra workshop.</span></li>
+          </ul>
+
+          <div class="accordion-group">
+            <div class="accordion-item">
+              <button class="accordion-trigger">Materials &amp; Care<span class="plus"></span></button>
+              <div class="accordion-panel"><div class="accordion-panel-inner">Solid hardwood frames are finished with a low-VOC matte sealant. Dust with a dry cloth and avoid direct, prolonged sunlight to preserve the tone of the wood over time.</div></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-trigger">Delivery &amp; Assembly<span class="plus"></span></button>
+              <div class="accordion-panel"><div class="accordion-panel-inner">Every order is delivered and assembled on-site by our own team, free of charge, anywhere in Ghana. International delivery is available on request — get in touch for a quote.</div></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-trigger">Warranty<span class="plus"></span></button>
+              <div class="accordion-panel"><div class="accordion-panel-inner">All frames carry a 5-year structural warranty. Upholstery and finishes are covered for 12 months against manufacturing defects.</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-section-row">
+        <div class="section-head">
+          <div><span class="eyebrow">You May Also Like</span><h2 class="display-2">Related Pieces</h2></div>
+        </div>
+        <div id="relatedGrid" class="grid product-grid" data-reveal-group></div>
+      </div>
+
+      <div class="product-section-row">
+        <div class="section-head">
+          <div><span class="eyebrow">Complete the Room</span><h2 class="display-2">Frequently Bought Together</h2></div>
+        </div>
+        <div id="fbtGrid" class="grid product-grid--3" data-reveal-group></div>
+      </div>
+
+      <div class="product-section-row" id="recentSection" style="display:none;">
+        <div class="section-head">
+          <div><span class="eyebrow">Your History</span><h2 class="display-2">Recently Viewed</h2></div>
+        </div>
+        <div id="recentGrid" class="grid product-grid" data-reveal-group></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Budu <small>Furnitures</small></a>
+        <p>Handcrafted furniture from Accra, Ghana — solid hardwoods, considered proportions, built to be lived with for generations.</p>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/budufurnitures/?hl=en" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="https://wa.me/233200000000" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.27-1.38a9.9 9.9 0 0 0 4.77 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.13-2.9-7C17.17 3.03 14.69 2 12.04 2z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="shop.html?room=living-room">Living Room</a></li>
+          <li><a href="shop.html?room=bedroom">Bedroom</a></li>
+          <li><a href="shop.html?room=dining-room">Dining Room</a></li>
+          <li><a href="shop.html">All Products</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="about.html#craftsmanship">Craftsmanship</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Care</h4>
+        <ul>
+          <li><a href="contact.html">Delivery Information</a></li>
+          <li><a href="contact.html">Returns &amp; Exchanges</a></li>
+          <li><a href="contact.html">Warranty</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="contact.html">Privacy Policy</a></li>
+          <li><a href="contact.html">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year>2026</span> Budu Furnitures. All rights reserved.</span>
+      <span>Handcrafted in Accra, Ghana</span>
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp-fab" href="https://wa.me/233200000000" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.27-1.38a9.9 9.9 0 0 0 4.77 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.13-2.9-7C17.17 3.03 14.69 2 12.04 2z"/></svg>
+</a>
+
+<div class="overlay-scrim"></div>
+
+<aside class="drawer" id="wishDrawer" aria-label="Wishlist">
+  <div class="drawer-head"><h3>Wishlist</h3><button data-close-drawer aria-label="Close wishlist">✕</button></div>
+  <div class="drawer-body" id="wishDrawerBody"></div>
+</aside>
+
+<aside class="drawer" id="compareDrawer" aria-label="Compare">
+  <div class="drawer-head"><h3>Compare</h3><button data-close-drawer aria-label="Close compare">✕</button></div>
+  <div class="drawer-body" id="compareDrawerBody"></div>
+</aside>
+
+<div class="modal-scrim" id="quickViewScrim">
+  <div class="quickview-modal"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
