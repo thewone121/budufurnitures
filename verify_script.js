@@ -35,7 +35,7 @@
   const $  = (sel, ctx) => (ctx || document).querySelector(sel);
   const $$ = (sel, ctx) => Array.from((ctx || document).querySelectorAll(sel));
   const on = (el, ev, fn, opts) => { if (el) el.addEventListener(ev, fn, opts); };
-  const money = (n) => '$' + Math.round(n).toLocaleString('en-US');
+  const money = (n) => 'GH₵' + Math.round(n).toLocaleString('en-GH');
   const qs = (name) => new URLSearchParams(window.location.search).get(name);
   const uid = () => Math.random().toString(36).slice(2, 9);
 
